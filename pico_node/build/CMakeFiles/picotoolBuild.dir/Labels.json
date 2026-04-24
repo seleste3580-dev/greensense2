@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/CMakeFiles/picotoolBuild"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/CMakeFiles/picotoolBuild.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/CMakeFiles/picotoolBuild-complete.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
+		},
+		{
+			"file" : "/home/seleste/greensense2/pico_node/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"picotoolBuild"
+		],
+		"name" : "picotoolBuild"
+	}
+}

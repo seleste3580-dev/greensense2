@@ -1,0 +1,7 @@
+/home/seleste/greensense2/pico_node/build/_deps/picotool/picotool
+/home/seleste/greensense2/pico_node/build/_deps/picotool/picotoolTargets.cmake
+/home/seleste/greensense2/pico_node/build/_deps/picotool/picotoolTargets-release.cmake
+/home/seleste/greensense2/pico_node/build/_deps/picotool/picotoolConfig.cmake
+/home/seleste/greensense2/pico_node/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/seleste/greensense2/pico_node/build/_deps/picotool/enc_bootloader.elf
+/home/seleste/greensense2/pico_node/build/_deps/picotool/enc_bootloader_mbedtls.elf

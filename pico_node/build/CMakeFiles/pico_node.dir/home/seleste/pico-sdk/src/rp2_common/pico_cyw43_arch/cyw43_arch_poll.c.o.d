@@ -1,0 +1,2 @@
+CMakeFiles/pico_node.dir/home/seleste/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c.o: \
+ /home/seleste/pico-sdk/src/rp2_common/pico_cyw43_arch/cyw43_arch_poll.c

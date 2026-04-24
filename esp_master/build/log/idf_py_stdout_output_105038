@@ -1,0 +1,854 @@
+Command: /home/seleste/.espressif/python_env/idf6.1_py3.13_env/bin/python /home/seleste/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/seleste/greensense2/esp_master/build/esp_master.elf /home/seleste/greensense2/esp_master/build/bootloader/bootloader.elf -m '/home/seleste/.espressif/python_env/idf6.1_py3.13_env/bin/python' '/home/seleste/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B
+FIRE:B 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF 6.1.0 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Apr 23 2026 19:47:11[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ca54h (117332) map[0m
+[0;32mI (128) esp_image: segment 1: paddr=0002ca7c vaddr=3ffb0000 size=0359ch ( 13724) load[0m
+[0;32mI (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=8ff84h (589700) map[0m
+[0;32mI (344) esp_image: segment 3: paddr=000bffac vaddr=3ffb359c size=0105ch (  4188) load[0m
+[0;32mI (346) esp_image: segment 4: paddr=000c1010 vaddr=40080000 size=1563ch ( 87612) load[0m
+[0;32mI (383) esp_image: segment 5: paddr=000d6654 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (394) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (395) boot: Disabling RNG early entropy source...[0m
+[0;32mI (405) cpu_start: Multicore app[0m
+[0;32mI (413) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (414) cpu_start: Pro cpu start user code[0m
+[0;32mI (414) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (416) app_init: Application information:[0m
+[0;32mI (419) app_init: Project name:     esp_master[0m
+[0;32mI (423) app_init: App version:      1[0m
+[0;32mI (427) app_init: Compile time:     Apr 23 2026 19:46:52[0m
+[0;32mI (432) app_init: ELF file SHA256:  6af221c8b...[0m
+[0;32mI (436) app_init: ESP-IDF:          6.1.0[0m
+[0;32mI (440) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (444) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (448) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (452) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (458) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (463) heap_init: At 3FFB8AE8 len 00027518 (157 KiB): DRAM[0m
+[0;32mI (468) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (474) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (479) heap_init: At 4009563C len 0000A9C4 (42 KiB): IRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (488) spi_flash: flash io: dio[0m
+[0;33mW (491) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (505) main_task: Started on CPU0[0m
+[0;32mI (515) main_task: Calling app_main()[0m
+[0;32mI (535) MASTER: ESP_WIFI_MODE_STA[0m
+[0;32mI (545) wifi:wifi driver task: 3ffc054c, prio:23, stack:6656, core=0[0m
+[0;32mI (555) wifi:wifi firmware version: 756b30f[0m
+[0;32mI (555) wifi:wifi certification version: v7.0[0m
+[0;32mI (555) wifi:config NVS flash: enabled[0m
+[0;32mI (555) wifi:config nano formatting: disabled[0m
+[0;32mI (565) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (565) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (565) wifi:Init management short buffer num: 32[0m
+[0;32mI (575) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (575) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (585) wifi:Init static rx buffer num: 10[0m
+[0;32mI (585) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi_init: rx ba win: 6[0m
+[0;32mI (595) wifi_init: accept mbox: 6[0m
+[0;32mI (595) wifi_init: tcpip mbox: 32[0m
+[0;32mI (595) wifi_init: udp mbox: 6[0m
+[0;32mI (605) wifi_init: tcp mbox: 6[0m
+[0;32mI (605) wifi_init: tcp tx win: 5760[0m
+[0;32mI (605) wifi_init: tcp rx win: 5760[0m
+[0;32mI (605) wifi_init: tcp mss: 1440[0m
+[0;32mI (615) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (615) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (625) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (625) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (715) wifi:mode : sta (68:25:dd:f1:ff:f0)[0m
+[0;32mI (715) wifi:enable tsf[0m
+[0;32mI (715) main_task: Returned from app_main()[0m
+[0;32mI (725) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (725) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (735) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (775) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (805) wifi:connected with Seleste-dev, aid = 4, channel 1, BW20, bssid = 6e:43:29:d1:d4:f2[0m
+[0;32mI (805) wifi:security: WPA2-PSK, phy: bgn, rssi: -45, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (815) wifi:pm start, type: 1[0m
+
+[0;32mI (815) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (875) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (875) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1855) esp_netif_handlers: sta ip: 10.201.130.74, mask: 255.255.255.0, gw: 10.201.130.48[0m
+[0;32mI (1855) MASTER: Got IP: 10.201.130.74[0m
+[0;32mI (1855) MASTER: Web server started[0m
+[0;32mI (1865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (2365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (2865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (3365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (3865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (4365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (4865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (5365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (5865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (6365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (6865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (7365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (7865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (8365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (8865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (9365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (9865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (10365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (10865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (11365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (11865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (12365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (12865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (13365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (13865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (14365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (14865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (15365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (15865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (16365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (16865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (17365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (17865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (18365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (18865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (19365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (19865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (20365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (20865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (21365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (21865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (22365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (22865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (23365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (23865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (24365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (24865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (25365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (25865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (26365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (26865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (27365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (27865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (28365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (28865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (29365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (29865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (30365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (30865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (31365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (31865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (32365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (32865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (33365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (33865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (34365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (34865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (35365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (35865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (36365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (36865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (37365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (37865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (38365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (38865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (39365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (39865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (40365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (40865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (41365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (41865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (42365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (42865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (43365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (43865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (44365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (44865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (45365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (45865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (46365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (46865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (47365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (47865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (48365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (48865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (49365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (49865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (50365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (50865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (51365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (51865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (52365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (52865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (53365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (53865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (54365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (54865) MASTER: Broadcasted: FIRE:B[0m
+[0;33mW (55335) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (55335) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (55365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (55395) wifi:<ba-add>idx:0 (ifx:0, 6e:43:29:d1:d4:f2), tid:0, ssn:16, winSize:64[0m
+[0;32mI (55865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (56365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (56865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (57365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (57865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (58365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (58865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (59365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (59865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (60365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (60865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (61365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (61865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (62365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (62865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (63365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (63865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (64365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (64865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (65365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (65865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (66365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (66865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (67365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (67865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (68365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (68865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (69365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (69865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (70365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (70865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (71365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (71865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (72365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (72865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (73365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (73865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (74365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (74865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (75365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (75865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (76365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (76865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (77365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (77865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (78365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (78865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (79365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (79865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (80365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (80865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (81365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (81865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (82365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (82865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (83365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (83865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (84365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (84865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (85365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (85865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (86365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (86865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (87365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (87865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (88365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (88865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (89365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (89865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (90365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (90865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (91365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (91865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (92365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (92865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (93365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (93865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (94365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (94865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (95365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (95865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (96365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (96865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (97365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (97865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (98365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (98865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (99365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (99865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (100365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (100865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (101365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (101865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (102365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (102865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (103365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (103865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (104365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (104865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (105365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (105865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (106365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (106865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (107365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (107865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (108365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (108865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (109365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (109865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (110365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (110865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (111365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (111865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (112365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (112865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (113365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (113865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (114365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (114865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (115365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (115865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (116365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (116865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (117365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (117865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (118365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (118865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (119365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (119865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (120365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (120865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (121365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (121865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (122365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (122865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (123365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (123865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (124365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (124865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (125365) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (125865) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (126365) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (126865) MASTER: Broadcasted: FIRE:B[0m
+[0;32mI (127365) MASTER: Broadcasted: FIRE:C[0m
+[0;32mI (127865) MASTER: Broadcasted: FIRE:A[0m
+[0;32mI (128365) MASTER: Broadcasted: FIRE:B[0m
+��������������������������������������������

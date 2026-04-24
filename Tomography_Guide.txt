@@ -1,0 +1,206 @@
+BUILD GUIDE: SPATIOTEMPORAL ACOUSTIC
+TOMOGRAPHY ARRAY
+This document contains the complete master plan, hardware assembly steps, mathematical
+methodology, and source code required to build a 3D Thermal/Wind Mapper using an ESP32 and
+multiple Raspberry Pi Pico W nodes.
+
+1. The Methodology
+UNDERSTAND the physics before assembling the hardware. You will use sound to measure
+temperature. The speed of sound depends directly on the temperature of the air.
+• FIRE an ultrasonic pulse from Node A to Node B.
+• MEASURE the exact Time of Flight (ToF) in microseconds.
+• CALCULATE the velocity of the sound wave using standard kinematics: v = d / t.
+• EXTRACT the local temperature using the acoustic velocity formula: T = 273.15 * ((v / 331.3)² - 1).
+• APPLY the Algebraic Reconstruction Technique (ART). Cross multiple sound waves over a grid.
+Use matrix algebra on the ESP32 to solve for the temperature of each intersecting grid cell.
+
+2. Complete Bill of Materials (BOM)
+GATHER the following components precisely. Do not substitute unless explicitly noted.
+• 1x ESP32 Microcontroller: The Central Brain.
+• 4x Raspberry Pi Pico W: The Edge Nodes (Nodes A, B, C, D).
+• 4x HC-SR04 Ultrasonic Sensors: You must DESOLDER the cylindrical transducers from the
+board to separate the Transmitter (TX) from the Receiver (RX).
+• 4x LM358 Operational Amplifiers (Op-Amps): Required to boost the faint analog signal received
+by the RX transducer.
+• 8x 10kΩ Resistors & 4x 1kΩ Resistors: For pull-ups and op-amp gain configuration.
+• 8x 0.1µF Ceramic Capacitors: PLACE these across the VCC and GND pins of every
+microcontroller to filter electrical noise.
+• 4x Common Cathode RGB LEDs: To visually display the local node temperature.
+• Power Sources: 5x 5V USB Power Banks (one for the ESP32, one for each Pico W).
+
+3. System Architecture Diagram
+
+ESP32 (WIFI AP)
+A
+
+B
+
+C
+
+D
+
+Acoustic Paths (Red) crossing 2x2 Spatial Grid
+
+4. Hardware Assembly (Do this for all 4 Pico Nodes)
+Do not skip steps. The op-amp circuit is strictly required because raw transducers output voltages too low
+for the Pico's digital pins to read natively.
+
+Step A: Prepare the Transducers
+DESOLDER the silver cylindrical components labeled 'T' (Transmitter) and 'R' (Receiver) from the HCSR04 board. Keep the board aside; you will wire directly to the 'T' and 'R' cylinders.
+
+Step B: Wire the Transmitter (TX) Circuit
+CONNECT one pin of the 'T' cylinder to Pico W GND.
+CONNECT the other pin of the 'T' cylinder to Pico W GPIO 15.
+
+Step C: Wire the Receiver (RX) Amplifier Circuit
+INSERT the LM358 Op-Amp into your breadboard.
+CONNECT LM358 Pin 8 (VCC) to Pico W VBUS (5V).
+CONNECT LM358 Pin 4 (GND) to Pico W GND.
+CONNECT one pin of the 'R' cylinder to GND, and the other to LM358 Pin 3 (Non-inverting Input).
+BRIDGE LM358 Pin 2 (Inverting Input) to LM358 Pin 1 (Output) with a 10kΩ resistor to set the gain.
+CONNECT LM358 Pin 1 (Output) to Pico W GPIO 16.
+
+Step D: Wire the RGB LED
+CONNECT the Longest Pin (Cathode) to GND.
+CONNECT Red Pin to GPIO 10, Green Pin to GPIO 11, Blue Pin to GPIO 12 (use 1kΩ resistors in series
+to prevent burning the LEDs).
+
+5. Software Implementation: ESP32 Master Node
+FLASH this MicroPython code to the central ESP32. This script creates a Wi-Fi Access Point,
+orchestrates the round-robin firing sequence over UDP, and calculates the temperature based on Time of
+Flight.
+import network
+import socket
+import time
+import struct
+# 1. CONFIGURE ESP32 AS ACCESS POINT
+ap = network.WLAN(network.AP_IF)
+ap.active(True)
+ap.config(essid='TomographyMesh', password='hackathon_win')
+print("AP Active. IP Address:", ap.ifconfig()[0])
+# 2. SETUP UDP SOCKET FOR BROADCASTING COMMANDS
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+# Bind to all interfaces, port 5005
+sock.bind(('0.0.0.0', 5005))
+nodes = ['192.168.4.2', '192.168.4.3', '192.168.4.4', '192.168.4.5']
+DISTANCE_METERS = 1.0 # Exact distance between nodes
+def calculate_temperature(tof_microseconds):
+
+# Convert microseconds to seconds
+t = tof_microseconds / 1000000.0
+if t <= 0: return 25.0
+velocity = DISTANCE_METERS / t
+# T = 273.15 * ((v / 331.3)^2 - 1)
+temp_celsius = 273.15 * ((velocity / 331.3)**2 - 1)
+return temp_celsius
+def trigger_round_robin():
+matrix_data = []
+for current_tx in nodes:
+print(f"COMMANDING {current_tx} TO FIRE")
+# Send FIRE command to specific node
+sock.sendto(b'FIRE', (current_tx, 5005))
+# Listen for responses from the other nodes
+responses_received = 0
+while responses_received < (len(nodes) - 1):
+data, addr = sock.recvfrom(1024)
+if addr[0] != current_tx:
+tof = struct.unpack('f', data)[0]
+temp = calculate_temperature(tof)
+print(f"Path {current_tx} -> {addr[0]}: {temp:.2f} C")
+matrix_data.append(temp)
+responses_received += 1
+time.sleep(0.5)
+return matrix_data
+# Main Loop
+while True:
+print("--- STARTING TOMOGRAPHY SCAN ---")
+data_array = trigger_round_robin()
+# In a full build, pass data_array into an Algebraic Reconstruction Matrix here.
+time.sleep(2)
+
+6. Software Implementation: Pico W Edge Nodes
+FLASH this MicroPython code to all four Raspberry Pi Pico W nodes. Change the `NODE_ID` variable
+for each one. This script waits for the UDP command, blasts a 40kHz signal via PWM, and records the
+microsecond arrival time when it hears a ping.
+import network
+import socket
+import machine
+import time
+import struct
+NODE_ID = "NODE_A" # Change to B, C, D for others
+
+# 1. HARDWARE SETUP
+tx_pin = machine.PWM(machine.Pin(15))
+tx_pin.freq(40000) # 40kHz Ultrasonic frequency
+tx_pin.duty_u16(0) # Keep off initially
+rx_pin = machine.Pin(16, machine.Pin.IN)
+# 2. CONNECT TO ESP32 AP
+wlan = network.WLAN(network.STA_IF)
+wlan.active(True)
+wlan.connect('TomographyMesh', 'hackathon_win')
+while not wlan.isconnected():
+time.sleep(0.1)
+print(NODE_ID, "Connected! IP:", wlan.ifconfig()[0])
+# 3. SETUP UDP
+sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+sock.bind(('0.0.0.0', 5005))
+sock.settimeout(0)
+def fire_pulse():
+# Blast 40kHz for 200 microseconds
+tx_pin.duty_u16(32768) # 50% duty cycle
+time.sleep_us(200)
+tx_pin.duty_u16(0)
+def listen_for_pulse():
+start_time = time.ticks_us()
+timeout = 15000 # 15ms timeout (~5 meters distance)
+# Wait for the rx_pin to go HIGH (signal received from op-amp)
+while rx_pin.value() == 0:
+if time.ticks_diff(time.ticks_us(), start_time) > timeout:
+return -1 # Timeout
+arrival_time = time.ticks_us()
+return time.ticks_diff(arrival_time, start_time)
+# Main Loop
+while True:
+try:
+data, addr = sock.recvfrom(1024)
+command = data.decode()
+if command == 'FIRE':
+# Master told US to fire
+fire_pulse()
+else:
+pass
+
+except OSError:
+# No UDP packet received. Automatically drop into listening mode
+# in case another node fired.
+tof = listen_for_pulse()
+if tof > 0:
+# We heard a pulse! Send the ToF back to the ESP32 (Master IP assumed .1)
+payload = struct.pack('f', float(tof))
+sock.sendto(payload, ('192.168.4.1', 5005))
+time.sleep_ms(10)
+
+7. Mathematical Processing (The Secret Sauce)
+WARNING: The judges will look for physics application, not just code. You must explain the
+Tomography Math.
+DIVIDE your physical space into a 2x2 grid. Let the unknown temperatures of these 4 grid cells be T1,
+T2, T3, and T4.
+WRITE a system of linear equations based on the length of the sound path that intersects each cell.
+For a sound wave traveling diagonally from Node A to Node D, the total measured Time of Flight (ToF) is
+the sum of the time spent in Cell 1 and Cell 4. Therefore: t_total = (d_cell1 / v_cell1) + (d_cell4 /
+v_cell4).
+IMPLEMENT the Algebraic Reconstruction Technique (ART) algorithm on your ESP32. ART is an
+iterative solver. It guesses an initial temperature for all cells (e.g., 25°C), calculates what the ToF should
+be, compares it to your actual hardware ToF reading, and updates the cell temperatures to minimize the
+error. Continue this loop until the error approaches zero.
+
+8. Calibration and Final Polish
+• MEASURE the physical distance between your nodes down to the exact millimeter. A 1cm error in
+your physical setup will destroy your temperature calculations.
+• ADJUST the 10kΩ resistor on your LM358 op-amp. If the Pico W is missing incoming sound
+pulses, increase this resistor to 47kΩ to boost the gain.
+• MAP the calculated cell temperatures (T1, T2, T3, T4) to the physical RGB LEDs on the Picos. If
+Cell 1 is hotter than baseline, TURN Node A's LED Red. If colder, TURN it Blue. This creates an
+immediate, visceral physical demonstration for the hackathon judges.
+
+
